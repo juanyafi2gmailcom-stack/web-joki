@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Joki Tugas • Juan</title>
+  <meta name="description" content="Joki tugas cepat, rapi — layanan oleh Juan. Hubungi lewat IG, WA, Email, GitHub." />
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Lucide icons (ESM) -->
+  <script type="module">
+    import { createIcons, Phone, Instagram, Mail, Github, User } from "https://cdn.jsdelivr.net/npm/lucide@latest/+esm";
+    window.addEventListener("DOMContentLoaded", () => createIcons({ icons: { Phone, Instagram, Mail, Github, User } }));
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <!-- Header -->
+    <header class="hdr" role="banner">
+      <div class="logo" aria-label="Logo Joki Tugas">JUAN<span class="dot">•</span></div>
+      <nav class="nav" role="navigation" aria-label="Utama">
+        <button id="themeToggle" class="nav-btn" aria-pressed="false">Mode</button>
+        <button id="downloadBtn" class="nav-btn ghost">Download</button>
+      </nav>
+    </header>
+
+    <!-- Top layanan ringkas -->
+    <section style="margin-bottom:18px;">
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <span class="neon-badge" style="padding:8px 14px;font-size:13px">tugas coding</span>
+        <span class="neon-badge" style="padding:8px 14px;font-size:13px">bikin website</span>
+        <span class="neon-badge" style="padding:8px 14px;font-size:13px">makalah</span>
+        <span class="neon-badge" style="padding:8px 14px;font-size:13px">metode numerik</span>
+        <span class="neon-badge" style="padding:8px 14px;font-size:13px">analisis & debug</span>
+      </div>
+    </section>
+
+    <!-- Main layout: hero (kiri) + profile CTA (kanan) -->
+    <main class="main" role="main">
+      <!-- HERO -->
+      <section class="panel hero" aria-labelledby="hero-title">
+        <h1 id="hero-title" class="title">by <span class="accent">Juan</span></h1>
+
+        <p class="subtitle">
+          Butuh bantuan tugas? Saya siap bantu — cepat, rapi, dan hasil terjamin.  
+          Pilih layanan sesuai kebutuhan: coding, website, makalah, hingga metode numerik.
+        </p>
+
+        <div class="actions" role="group" aria-label="Aksi utama">
+          <a href="https://wa.me/6285645700071?text=Hallo%20Juan%2C%20saya%20mau%20joki%20tugas%20dong" 
+             target="_blank" class="btn primary">Pesan via WA</a>
+          <a href="https://instagram.com/juwan_yf" target="_blank" class="btn outline">DM Instagram</a>
+        </div>
+
+        <div style="margin-top:22px;">
+          <small style="color:var(--muted)">Klik "Pesan via WA" untuk langsung chat. Sertakan detail tugas & deadline agar proses cepat.</small>
+        </div>
+
+        <div class="glow-sphere" aria-hidden="true"></div>
+      </section>
+
+      <!-- PROFILE CARD (ringkas) -->
+      <aside class="panel card" aria-labelledby="card-title">
+        <div class="card-head">
+          <div class="avatar" aria-hidden="true">J</div>
+          <div>
+            <div class="name" id="card-title">Juan — Joki Tugas</div>
+            <div class="role">Cepat • Rapi • Terpercaya</div>
+          </div>
+        </div>
+
+        <p class="desc">
+          Fokus di kualitas: saya kerjakan tugas sesuai instruksi dan deadline. Harga transparan & revisi sesuai paket.
+        </p>
+
+        <div class="card-actions" style="margin-top:18px">
+          <a href="https://wa.me/6285645700071?text=Hallo%20Juan%2C%20saya%20mau%20joki%20tugas%20dong" 
+             target="_blank" class="btn outline">Hubungi via WA</a>
+          <a href="https://instagram.com/juwan_yf" target="_blank" class="btn primary small">Buka IG</a>
+        </div>
+      </aside>
+    </main>
+
+    <!-- LAYANAN DETAIL -->
+    <section style="margin-top:28px;">
+      <div class="panel" style="padding:22px 26px;">
+        <h2 style="font-size:20px;margin-bottom:12px;color:var(--text)">Layanan yang tersedia</h2>
+
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px">
+          <article>
+            <h3 style="margin-bottom:8px;color:var(--neon-cyan)">Tugas Coding</h3>
+            <p style="color:var(--muted);font-size:14px;line-height:1.5">
+              Pengerjaan tugas pemrograman (Python, C++, Java, MATLAB, dsb). Termasuk penjelasan kode & dokumentasi singkat.
+            </p>
+            <div style="display:flex;gap:10px;margin-top:10px;">
+              <a href="https://wa.me/6285645700071?text=Hallo%20Juan%2C%20saya%20mau%20joki%20tugas%20dong" class="btn outline" target="_blank">WA</a>
+              <a href="https://instagram.com/juwan_yf" class="btn outline" target="_blank">IG</a>
+            </div>
+          </article>
+
+          <article>
+            <h3 style="margin-bottom:8px;color:var(--neon-pink)">Bikin Website</h3>
+            <p style="color:var(--muted);font-size:14px;line-height:1.5">
+              Pembuatan website statis/dinamis, portfolio, landing page, atau sistem kecil. Deploy opsional sesuai paket.
+            </p>
+            <div style="display:flex;gap:10px;margin-top:10px;">
+              <a href="https://wa.me/6285645700071?text=Hallo%20Juan%2C%20saya%20mau%20joki%20tugas%20dong" class="btn outline" target="_blank">WA</a>
+              <a href="https://instagram.com/juwan_yf" class="btn outline" target="_blank">IG</a>
+            </div>
+          </article>
+
+          <article>
+            <h3 style="margin-bottom:8px;color:var(--neon-purple)">Makalah & Laporan</h3>
+            <p style="color:var(--muted);font-size:14px;line-height:1.5">
+              Penyusunan makalah, esai, dan laporan sesuai format (APA/IEEE/MLA jika diminta). Riset & referensi singkat juga tersedia.
+            </p>
+            <div style="display:flex;gap:10px;margin-top:10px;">
+              <a href="https://wa.me/6285645700071?text=Hallo%20Juan%2C%20saya%20mau%20joki%20tugas%20dong" class="btn outline" target="_blank">WA</a>
+              <a href="https://instagram.com/juwan_yf" class="btn outline" target="_blank">IG</a>
+            </div>
+          </article>
+
+          <article>
+            <h3 style="margin-bottom:8px;color:var(--neon-cyan)">Metode Numerik</h3>
+            <p style="color:var(--muted);font-size:14px;line-height:1.5">
+              Penyelesaian soal metode numerik (Newton, Runge-Kutta, integrasi numerik, dll) dengan penjelasan langkah dan kode.
+            </p>
+            <div style="display:flex;gap:10px;margin-top:10px;">
+              <a href="https://wa.me/6285645700071?text=Hallo%20Juan%2C%20saya%20mau%20joki%20tugas%20dong" class="btn outline" target="_blank">WA</a>
+              <a href="https://instagram.com/juwan_yf" class="btn outline" target="_blank">IG</a>
+            </div>
+          </article>
+
+          <article>
+            <h3 style="margin-bottom:8px;color:var(--neon-pink)">Analisis & Debug</h3>
+            <p style="color:var(--muted);font-size:14px;line-height:1.5">
+              Review kode, perbaikan bug, optimasi, dan dokumentasi perubahan agar kamu paham solusinya.
+            </p>
+            <div style="display:flex;gap:10px;margin-top:10px;">
+              <a href="https://wa.me/6285645700071?text=Hallo%20Juan%2C%20saya%20mau%20joki%20tugas%20dong" class="btn outline" target="_blank">WA</a>
+              <a href="https://instagram.com/juwan_yf" class="btn outline" target="_blank">IG</a>
+            </div>
+          </article>
+        </div>
+
+        <div style="margin-top:16px;color:var(--muted);font-size:13px">
+          Untuk pesan: klik <strong>Pesan via WA</strong> atau tombol WA pada layanan. Sertakan detail tugas, deadline, dan format yang diinginkan.
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAK (DI BAWAH: panel besar, dua kolom) -->
+    <section style="margin-top:26px;">
+      <div class="panel" style="padding:22px 26px;">
+        <h2 style="font-size:20px;margin-bottom:12px;color:var(--text)">Kontak & Cara Pesan</h2>
+
+        <p style="color:var(--muted);margin-bottom:14px">Hubungi langsung lewat salah satu cara di bawah. Kirim detail tugas & deadline agar proses cepat.</p>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+          <!-- kontak utama -->
+          <div style="background:rgba(255,255,255,0.01);padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)">
+            <div style="font-weight:800;margin-bottom:10px;display:flex;align-items:center;gap:8px">
+              <i data-lucide="user" style="width:18px;color:var(--neon-cyan)"></i>
+              <div>Kontak Utama</div>
+            </div>
+
+            <div style="color:var(--muted);line-height:1.8;font-size:14px">
+              <div style="display:flex;align-items:center;gap:8px">
+                <i data-lucide="phone" style="width:18px;color:var(--neon-cyan)"></i>
+                <div><strong>WA:</strong> <a class="contact-link" href="https://wa.me/6285645700071" target="_blank">+62 856-4570-0071</a></div>
+              </div>
+
+              <div style="display:flex;align-items:center;gap:8px;margin-top:8px">
+                <i data-lucide="instagram" style="width:18px;color:var(--neon-pink)"></i>
+                <div><strong>IG:</strong> <a class="contact-link" href="https://instagram.com/juwan_yf" target="_blank">@juwan_yf</a></div>
+              </div>
+
+              <div style="display:flex;align-items:center;gap:8px;margin-top:8px">
+                <i data-lucide="mail" style="width:18px;color:var(--neon-cyan)"></i>
+                <div><strong>Email:</strong> <a class="contact-link" href="mailto:juanasadel92@gmail.com">juanasadel92@gmail.com</a></div>
+              </div>
+
+              <div style="display:flex;align-items:center;gap:8px;margin-top:8px">
+                <i data-lucide="github" style="width:18px;color:var(--neon-purple)"></i>
+                <div><strong>GitHub:</strong> <a class="contact-link" href="https://github.com/juanyafi2gmailcom-stack" target="_blank">juanyafi2gmailcom-stack</a></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- cara pesan -->
+          <div style="background:rgba(255,255,255,0.01);padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)">
+            <div style="font-weight:800;margin-bottom:10px;display:flex;align-items:center;gap:8px">
+              <i data-lucide="phone" style="width:18px;color:var(--neon-cyan)"></i>
+              <div>Cara Pesan Cepat</div>
+            </div>
+
+            <ol style="color:var(--muted);line-height:1.6;font-size:14px;padding-left:18px;margin:0">
+              <li>Kirim pesan WA / DM IG: sebutkan layanan & deadline.</li>
+              <li>Terima penawaran harga & estimasi waktu.</li>
+              <li>Konfirmasi, lalu tugas dikerjakan sesuai kesepakatan.</li>
+            </ol>
+
+            <div style="margin-top:12px">
+              <a href="https://wa.me/6285645700071?text=Hallo%20Juan%2C%20saya%20mau%20joki%20tugas%20dong" class="btn primary" target="_blank">Pesan via WA</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="ftr" role="contentinfo">
+      © <span id="year"></span> joki tugas — crafted by Juan
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

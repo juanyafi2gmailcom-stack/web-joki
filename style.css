@@ -1,0 +1,352 @@
+/* ==== style.css — Joki Tugas by Juan (Futuristic Cyberpunk Final Update) ==== */
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap');
+
+:root {
+  --bg: #050011;
+  --panel: #0b0222;
+  --text: #e2e7ff;
+  --muted: #8f95c8;
+  --neon-pink: #ff00c8;
+  --neon-cyan: #00f6ff;
+  --neon-purple: #a855f7;
+  --border: rgba(255, 255, 255, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  background: radial-gradient(circle at 10% 20%, rgba(168,85,247,0.12), transparent 40%),
+              radial-gradient(circle at 90% 80%, rgba(0,246,255,0.08), transparent 40%),
+              linear-gradient(180deg, var(--bg), #070014);
+  color: var(--text);
+  font-family: "Orbitron", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* WRAPPER */
+.wrap {
+  max-width: 1150px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* HEADER */
+.hdr {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  background: linear-gradient(90deg, var(--neon-pink), var(--neon-cyan));
+  -webkit-background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 12px var(--neon-cyan);
+}
+
+.logo .dot {
+  color: var(--neon-cyan);
+}
+
+/* NAV BUTTONS */
+.nav {
+  display: flex;
+  gap: 12px;
+}
+
+.nav-btn {
+  background: transparent;
+  border: 1px solid var(--border);
+  padding: 8px 14px;
+  border-radius: 12px;
+  color: var(--muted);
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(8px);
+}
+
+.nav-btn:hover {
+  color: var(--neon-cyan);
+  border-color: var(--neon-cyan);
+  box-shadow: 0 0 12px var(--neon-cyan);
+  transform: translateY(-3px);
+}
+
+/* MAIN GRID */
+.main {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 26px;
+  align-items: start;
+}
+
+/* PANELS */
+.panel {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 28px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.6);
+}
+
+/* HERO */
+.hero {
+  min-height: 400px;
+  position: relative;
+}
+
+.glow-sphere {
+  position: absolute;
+  right: -120px;
+  top: -80px;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(0, 246, 255, 0.25), transparent 60%);
+  filter: blur(100px);
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.title {
+  font-size: 54px;
+  font-weight: 800;
+  background: linear-gradient(90deg, var(--neon-pink), var(--neon-cyan));
+  -webkit-background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 16px var(--neon-cyan);
+  margin-bottom: 14px;
+}
+
+.subtitle {
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+  max-width: 560px;
+}
+
+/* BUTTONS */
+.actions {
+  display: flex;
+  gap: 16px;
+}
+
+.btn {
+  padding: 12px 20px;
+  border-radius: 12px;
+  border: none;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn.primary {
+  background: linear-gradient(90deg, var(--neon-pink), var(--neon-cyan));
+  color: #050011;
+  box-shadow: 0 0 20px var(--neon-cyan);
+}
+
+.btn.primary:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 25px var(--neon-pink);
+}
+
+.btn.outline {
+  border: 1px solid var(--neon-purple);
+  color: var(--neon-purple);
+  background: transparent;
+}
+
+.btn.outline:hover {
+  color: var(--neon-pink);
+  border-color: var(--neon-pink);
+  box-shadow: 0 0 20px var(--neon-pink);
+  transform: translateY(-4px);
+}
+
+/* CARD */
+.card-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--neon-pink), var(--neon-cyan));
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  color: #050011;
+  box-shadow: 0 0 18px var(--neon-cyan);
+}
+
+.name {
+  font-weight: 800;
+  color: var(--text);
+}
+
+.role {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.desc {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+/* CONTACT LINK */
+.contact-link {
+  text-decoration: none;
+  color: var(--neon-cyan);
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.contact-link:hover {
+  color: var(--neon-pink);
+  text-shadow: 0 0 10px var(--neon-pink);
+  transform: translateX(4px);
+}
+
+/* FOOTER */
+.ftr {
+  text-align: center;
+  margin-top: 40px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* BADGES */
+.neon-badge {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-weight: 600;
+  color: var(--neon-cyan);
+  border: 1px solid var(--neon-cyan);
+  box-shadow: 0 0 12px var(--neon-cyan), inset 0 0 8px rgba(0,255,255,0.3);
+  animation: pulse 3s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%,100% { box-shadow: 0 0 12px var(--neon-cyan); }
+  50% { box-shadow: 0 0 18px var(--neon-pink); }
+}
+
+/* SERVICE CARDS */
+.panel article {
+  transition: all 0.3s ease;
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.03);
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.panel article:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.05);
+}
+
+/* ICONS (Lucide) */
+svg {
+  transition: all 0.3s ease;
+}
+svg:hover {
+  filter: drop-shadow(0 0 6px var(--neon-cyan));
+  transform: scale(1.1);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .main {
+    grid-template-columns: 1fr;
+  }
+
+  .title {
+    font-size: 40px;
+  }
+
+  .actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  section .panel div[style*="grid-template-columns:1fr 1fr"] {
+    grid-template-columns: 1fr !important;
+  }
+}
+/* === FIX: Card tombol keluar panel (v2) === */
+.card {
+    overflow: visible !important; /* biar glow tombol keliatan penuh */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 260px;
+  }
+  
+  .card-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: auto;
+  }
+  
+  .card-actions .btn {
+    flex: 1;
+    text-align: center;
+    min-width: 120px;
+  }
+  
+  .card .btn.primary,
+  .card .btn.outline {
+    box-shadow: 0 0 18px rgba(0, 255, 255, 0.3);
+    position: relative;
+  }
+  
+  .card .btn.primary:hover,
+  .card .btn.outline:hover {
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 0 25px rgba(255, 0, 200, 0.6);
+  }
+  
+  /* Responsive fix for mobile */
+  @media (max-width: 900px) {
+    .card-actions {
+      flex-direction: column;
+    }
+    .card-actions .btn {
+      width: 100%;
+    }
+  }
+  
